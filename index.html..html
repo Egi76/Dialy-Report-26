@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laporan Kerja Harian — HR-GA / IT-GA / HSE-GA / Accounting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=i4RDVMfzys5UJqGIHNdU8HvRkh-8PuLuEOHvHg-R4IjjMBrStHVVISbXA68XD3XqrErEm8rH53NwmelxLnNyPBdSCD73JV8Hxy_NFLEHQzGadfK-4kpPci-7xA4fhCDG3lVHIG-vR6pBfIeOc_LyuOme8xlsamaSfY31iN5WBn0B03eXs_ig3dGzp6xX_BrGRJ__VU-WymJQvdXj1cLTd6vcpMIm9jSUh0aik9i2ZPBamCKBxQchPy1w3EalDlGgebP3zAY6_x0XYhAIi5Go7ZyxNclOzHOpRrJ0WO2EqiPvwXhCcwAIl-kQpZB9-9w7VdACieUMG7gHBbPXAFvF5tXnYH1nVc8Kf2i6h0N2xasFJifFXA_QV1oV8vZFG2qVb5D5fSxM9pToN6bO9R5L8ywV93YWoEeQH2-Ntd4YyZeq-w8W0BTnWJFmMbMqSZJbP6c1wfbWW26whqdCnX3Tf99D8dCbmM-gSSwHRG9_7m7GWBVPLXnqWlzOTATlUfeRKBlu6ISYaP3uQVIedBXYlA9ZGZaUJ3QR85XctZx-7KYGDnyOw3B698nCL0iBdzKuevPI5qVuohM6X17f-XKmeJucHbNSIXreRPwi5On3SKszUOS4kecrGh446ruIz_OQceHFG0djOXtsDY-yB0fyiNMWo1fyPg2qqjSI1ywAG-0KCMAXBhd9bN_FWcuiRwO2cjKii1PAvskBLMScNewnadWpftNiOhQLrc82lDTkNE5mVZuQmd_pljkEop7yPJ2kz3LJGuLroWMNlEYSg_uNHhmpN6RZlXwRxFWWI9DvMe-r06uqiQ6vqSfSGQ0z_RT5oQkpb7gsf7QahJjYjL1OvTZRfneV11MzIrHIm8Jmg83iAOaUiItLTGo7kpJTQZNe6OcAfT90Gor9qeheXxdWVYQ12An0bVHxm6nNWGsacQMeVsLm9aBavCfQe5PTjXMQxBZz0-1pFIX58H5sUNz1Fj53h9FdiI10AvRgRUrcRLmsBMKVChZ4FcxmGYuIbtBYKsgZCADVKqOhjG2wvv8K0IhoUvaAuRshVsy6erZj6Bg-_iGDWeyuTnTSGOk2xvVgUfj6_1CrQ3RI_RCgA6G6UhPxeEvpKwgATQBEwwlm9qr6i_lF4R-C_cDinmLHKlktM8w_QeKrKVDZ0A3cO66ia4PE9nR7RIkOit-2n44lIH_u7XCLkRgijrnH-hA9u5kyne3WqOKqX266jYfp9u7i7amuZrKGUIvLntNv60yqGVid_dTy4bW1BYeRLd87us96Kejm6v3MpYHQPXvuVKloW2_V3p2Ld7A4TXUzIxyCUEu5qXGOuuUOZg5udvo6oeh9Y1EqEhzQWWPC7Q2D_uqgIeChD697suC3yqv8REKpoyYHi_d9vv2xOxKrr9OG6O4YM2rJ3seztsXTzMK_vP73XCgW0yuLEcJzVxzsLQRNHpnNuN43_1T6XL_RBUvF4tOmF8BREnviC8jL0wGOrCUwQB4y-iD3Zn30EOeL0J_Wy-Fn_m1PirgRDpglDdqPSf_S8jv2clR-MqG-l9dFY_vyLbjZffcbtwETS8BuB6egmaL8JvHe-UNR2-RUacbWLaA8" nonce="484b1131a8c020c183d59f24f0650970" charset="UTF-8"></script><style>
+  :root{
+    --ink:#1C2541; --steel:#4A5568; --steel-light:#7A8699;
+    --paper:#F7F3E8; --paper-dark:#EDE6D3; --yellow:#F2B705; --yellow-dark:#B8860B;
+    --blue:#2A5A9E; --blue-bg:#E2ECFB;
+    --green:#3C7A56; --green-bg:#E4F1E8;
+    --red:#B33A3A; --red-bg:#FBE3E3;
+    --gray-line:#D8D2C0; --bg:#EFEBE0; --card-bg:#FFFEFA;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);font-family:'Noto Sans',sans-serif;color:var(--ink);}
+  .wrap{max-width:1180px;margin:0 auto;padding:24px 20px 60px;}
+
+  .header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:4px solid var(--ink);padding-bottom:14px;margin-bottom:22px;flex-wrap:wrap;gap:12px;}
+  .header .brand-line{display:flex;align-items:center;gap:14px;}
+  .clock-badge{
+    width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);
+    display:flex;align-items:center;justify-content:center;position:relative;flex-shrink:0;
+  }
+  .clock-badge::before{content:"";position:absolute;width:2px;height:15px;background:var(--ink);top:11px;left:25px;transform-origin:bottom;transform:rotate(35deg);}
+  .clock-badge::after{content:"";position:absolute;width:2px;height:11px;background:var(--ink);top:15px;left:25px;transform-origin:bottom;transform:rotate(-70deg);}
+  h1{font-family:'Oswald',sans-serif;font-weight:700;font-size:26px;letter-spacing:0.5px;margin:0;text-transform:uppercase;}
+  .subtitle{font-size:13px;color:var(--steel);margin-top:2px;}
+
+  .tabs{display:flex;gap:0;margin-bottom:24px;border-bottom:1.5px solid var(--gray-line);}
+  .tab{padding:11px 20px;cursor:pointer;font-weight:600;font-size:13px;color:var(--steel);border-bottom:3px solid transparent;text-transform:uppercase;letter-spacing:0.4px;}
+  .tab.active{color:var(--ink);border-bottom-color:var(--yellow);}
+  .panel{display:none;}
+  .panel.active{display:block;}
+
+  .form-card{background:var(--card-bg);border:1.5px solid var(--ink);padding:26px 28px 28px;}
+  .form-eyebrow{font-family:'Oswald',sans-serif;font-size:12px;font-weight:600;letter-spacing:2px;color:var(--yellow-dark);text-transform:uppercase;margin-bottom:4px;}
+  .form-title{font-family:'Oswald',sans-serif;font-size:20px;font-weight:600;margin:0 0 18px;}
+
+  .head-fields{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:22px;}
+  @media(max-width:720px){.head-fields{grid-template-columns:1fr;}}
+  .field label{display:block;font-size:12px;font-weight:600;color:var(--steel);margin-bottom:5px;text-transform:uppercase;letter-spacing:0.4px;}
+  .field input, .field select, .field textarea{
+    width:100%;padding:9px 11px;border:1.3px solid var(--gray-line);border-radius:2px;
+    font-family:'Noto Sans';font-size:14px;background:#fff;color:var(--ink);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{outline:none;border-color:var(--ink);}
+
+  .task-table-wrap{overflow-x:auto;margin-bottom:14px;}
+  .task-table{width:100%;border-collapse:collapse;min-width:760px;}
+  .task-table th{
+    font-family:'Oswald',sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:0.4px;
+    text-align:left;color:var(--steel);border-bottom:2px solid var(--ink);padding:7px 8px;font-weight:600;
+  }
+  .task-table td{padding:6px 8px;border-bottom:1px solid var(--gray-line);vertical-align:top;}
+  .task-table input, .task-table select{
+    width:100%;border:1.3px solid var(--gray-line);border-radius:2px;padding:6px 7px;font-size:13px;font-family:'Noto Sans';background:#fff;color:var(--ink);
+  }
+  .task-table input:focus, .task-table select:focus{outline:none;border-color:var(--ink);}
+  .col-jenis{min-width:190px;}
+  .col-time{width:100px;}
+  .col-progress{width:130px;}
+  .col-ket{min-width:160px;}
+  .col-del{width:34px;text-align:center;}
+  .del-row-btn{background:none;border:none;color:var(--red);font-size:16px;cursor:pointer;line-height:1;}
+
+  .add-row-btn{
+    font-size:12px;padding:7px 13px;border:1.3px solid var(--gray-line);background:#fff;
+    border-radius:2px;cursor:pointer;font-weight:600;color:var(--steel);margin-bottom:20px;
+  }
+  .add-row-btn:hover{border-color:var(--ink);color:var(--ink);}
+
+  .totals-bar{
+    display:flex;gap:24px;flex-wrap:wrap;padding:12px 14px;background:var(--paper-dark);
+    margin-bottom:20px;font-size:13px;
+  }
+  .totals-bar b{font-family:'Oswald',sans-serif;font-weight:600;}
+
+  .submit-btn{
+    padding:13px 26px;background:var(--yellow);border:1.5px solid var(--ink);color:var(--ink);
+    font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;text-transform:uppercase;
+    letter-spacing:1px;cursor:pointer;
+  }
+  .submit-btn:hover{background:var(--yellow-dark);}
+  .form-msg{font-size:13px;margin-top:12px;color:var(--green);font-weight:600;display:none;}
+
+  .badge{display:inline-block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.3px;padding:3px 8px;border-radius:2px;}
+  .badge-belum{background:var(--paper-dark);color:var(--steel);}
+  .badge-proses{background:var(--blue-bg);color:var(--blue);}
+  .badge-selesai{background:var(--green-bg);color:var(--green);}
+  .badge-tertunda{background:var(--red-bg);color:var(--red);}
+
+  .filter-bar{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap;align-items:center;}
+  .filter-bar input, .filter-bar select{padding:8px 10px;border:1.3px solid var(--gray-line);border-radius:2px;font-size:13px;background:#fff;color:var(--ink);}
+  .filter-bar .count-info{font-size:12px;color:var(--steel);margin-left:auto;}
+
+  .report-list{display:flex;flex-direction:column;gap:12px;}
+  .report-card{background:var(--card-bg);border:1px solid var(--gray-line);border-left:4px solid var(--ink);}
+  .report-summary{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;cursor:pointer;flex-wrap:wrap;gap:10px;}
+  .report-summary:hover{background:var(--paper);}
+  .report-who{font-weight:600;font-size:14px;}
+  .report-meta{font-size:12px;color:var(--steel);margin-top:3px;}
+  .report-stats{display:flex;gap:10px;font-size:12px;color:var(--steel);align-items:center;flex-wrap:wrap;}
+  .report-detail{display:none;border-top:1px solid var(--gray-line);padding:14px 16px 16px;}
+  .report-detail.show{display:block;}
+  .detail-table{width:100%;border-collapse:collapse;}
+  .detail-table th{font-size:10.5px;text-transform:uppercase;letter-spacing:0.3px;color:var(--steel);text-align:left;padding:5px 6px;border-bottom:1.5px solid var(--ink);}
+  .detail-table td{font-size:12.5px;padding:6px 6px;border-bottom:1px solid var(--gray-line);}
+  .empty-state{font-size:13px;color:var(--steel);padding:24px 4px;}
+
+  .col-kpi{min-width:170px;}
+  .kpi-note{font-size:12px;color:var(--steel);margin:-10px 0 16px;}
+  .kpi-filter-note{font-size:12px;color:var(--steel);margin-bottom:16px;}
+  .kpi-row{background:var(--card-bg);border:1px solid var(--gray-line);padding:12px 14px;margin-bottom:10px;}
+  .kpi-row-head{display:flex;justify-content:space-between;gap:10px;margin-bottom:6px;flex-wrap:wrap;}
+  .kpi-name{font-weight:600;font-size:13.5px;}
+  .kpi-pct{font-size:12px;color:var(--yellow-dark);font-weight:700;}
+  .kpi-bar-wrap{background:var(--paper-dark);height:6px;margin-bottom:6px;}
+  .kpi-bar{background:var(--green);height:100%;}
+  .kpi-substats{font-size:11.5px;color:var(--steel);}
+  .kpi-nonkpi-note{font-size:12px;color:var(--steel);font-style:italic;padding:10px 2px 0;}
+
+  .chart-title{font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.4px;color:var(--steel);margin-bottom:12px;}
+  .chart-wrap{margin-bottom:24px;}
+  .chart-row{display:grid;grid-template-columns:190px 1fr 46px;align-items:center;gap:10px;margin-bottom:9px;font-size:12.5px;}
+  @media(max-width:600px){.chart-row{grid-template-columns:120px 1fr 40px;font-size:11.5px;}}
+  .chart-label{font-weight:600;}
+  .chart-bar-wrap{background:var(--paper-dark);height:10px;}
+  .chart-bar{background:var(--yellow-dark);height:100%;}
+  .chart-pct{text-align:right;font-weight:700;font-family:'Oswald',sans-serif;}
+  .kpi-section{border:1px solid var(--gray-line);margin-bottom:10px;}
+  .kpi-section-head{
+    font-family:'Oswald',sans-serif;padding:11px 14px;cursor:pointer;font-weight:600;font-size:13px;
+    text-transform:uppercase;letter-spacing:0.4px;background:var(--paper-dark);
+  }
+  .kpi-section-head:hover{background:var(--gray-line);}
+  .kpi-section-body{display:none;padding:12px 14px 4px;}
+  .kpi-section-body.show{display:block;}
+  .kpi-section-body-plain{margin-top:4px;}
+
+  .manage-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--gray-line);background:var(--card-bg);margin-bottom:8px;}
+  .manage-item-text{flex:1;font-size:13.5px;}
+  .manage-item input{flex:1;padding:7px 9px;border:1.3px solid var(--gray-line);border-radius:2px;font-size:13.5px;font-family:'Noto Sans';color:var(--ink);}
+  .manage-item button{font-size:11.5px;padding:6px 10px;border:1.3px solid var(--gray-line);background:#fff;border-radius:2px;cursor:pointer;font-weight:600;color:var(--steel);flex-shrink:0;}
+  .manage-item button:hover{border-color:var(--ink);color:var(--ink);}
+  .manage-item .del-btn{color:var(--red);}
+  .manage-item .del-btn:hover{border-color:var(--red);color:var(--red);}
+  .add-kpi-row{display:flex;gap:8px;margin-top:14px;}
+  .add-kpi-row input{flex:1;padding:9px 11px;border:1.3px solid var(--gray-line);border-radius:2px;font-size:14px;font-family:'Noto Sans';color:var(--ink);}
+  .add-kpi-row button{padding:9px 16px;background:var(--yellow);border:1.5px solid var(--ink);border-radius:2px;font-weight:600;cursor:pointer;color:var(--ink);white-space:nowrap;}
+  .add-kpi-row button:hover{background:var(--yellow-dark);}
+  .manage-note{font-size:12px;color:var(--steel);margin-bottom:16px;}
+
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h2 class="sr-only">Formulir laporan kerja harian untuk staf HR-GA, IT-GA, HSE-GA, dan Accounting, berisi jenis pekerjaan, waktu, dan progress, serta rekap laporan yang sudah masuk.</h2>
+
+  <div class="header">
+    <div class="brand-line">
+      <div class="clock-badge"></div>
+      <div>
+        <h1>Laporan Kerja Harian</h1>
+        <div class="subtitle">Departemen HRD-GA-FAT-IT-HSE</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab active" data-tab="isi" onclick="switchTab('isi')">Isi Laporan</div>
+    <div class="tab" data-tab="rekap" onclick="switchTab('rekap')">Rekap Laporan</div>
+    <div class="tab" data-tab="kpi" onclick="switchTab('kpi')">Dashboard KPI</div>
+    <div class="tab" data-tab="kelola" onclick="switchTab('kelola')">Kelola KPI</div>
+  </div>
+
+  <div class="panel active" id="panel-isi">
+    <div class="form-card">
+      <div class="form-eyebrow">Laporan harian</div>
+      <p class="form-title">Isi laporan pekerjaan hari ini</p>
+
+      <div class="head-fields">
+        <div class="field">
+          <label for="f-nama">Nama</label>
+          <input id="f-nama" type="text" placeholder="Nama lengkap Anda">
+        </div>
+        <div class="field">
+          <label for="f-jabatan">Jabatan</label>
+          <select id="f-jabatan" onchange="onJabatanChange()">
+            <option value="">Pilih jabatan</option>
+            <option>Manager HRD-GA-FAT-IT-HSE</option>
+            <option>Sr. SPV HR-GA</option>
+            <option>Staff HR-GA</option>
+            <option>Staff IT-GA</option>
+            <option>Staff HSE-GA</option>
+            <option>Staff Accounting AP</option>
+            <option>Staff Accounting AR</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-tanggal">Tanggal</label>
+          <input id="f-tanggal" type="date">
+        </div>
+      </div>
+
+      <div class="kpi-note">Pilih jabatan dulu supaya pilihan KPI di tiap baris pekerjaan sesuai. Pekerjaan administratif yang tidak terkait KPI bisa ditandai "Lainnya / non-KPI".</div>
+      <div class="task-table-wrap">
+        <table class="task-table">
+          <thead>
+            <tr>
+              <th class="col-jenis">Jenis pekerjaan</th>
+              <th class="col-time">Jam mulai</th>
+              <th class="col-time">Jam selesai</th>
+              <th class="col-progress">Progress</th>
+              <th class="col-kpi">KPI terkait</th>
+              <th class="col-ket">Keterangan</th>
+              <th class="col-del"></th>
+            </tr>
+          </thead>
+          <tbody id="taskBody"></tbody>
+        </table>
+      </div>
+      <button class="add-row-btn" onclick="addTaskRow()">+ Tambah pekerjaan</button>
+
+      <div class="totals-bar" id="totalsBar"></div>
+
+      <button class="submit-btn" onclick="submitReport()">Kirim laporan hari ini</button>
+      <div class="form-msg" id="formMsg">Laporan berhasil dikirim. Terima kasih.</div>
+    </div>
+  </div>
+
+  <div class="panel" id="panel-rekap">
+    <div class="filter-bar">
+      <input type="date" id="filterTanggalDari" onchange="renderRekap()">
+      <span style="font-size:12px;color:var(--steel);">sampai</span>
+      <input type="date" id="filterTanggalSampai" onchange="renderRekap()">
+      <select id="filterJabatan" onchange="renderRekap()">
+        <option value="">Semua jabatan</option>
+        <option>Manager HRD-GA-FAT-IT-HSE</option>
+            <option>Sr. SPV HR-GA</option>
+        <option>Staff HR-GA</option>
+        <option>Staff IT-GA</option>
+        <option>Staff HSE-GA</option>
+        <option>Staff Accounting AP</option>
+        <option>Staff Accounting AR</option>
+      </select>
+      <input type="text" id="filterNama" placeholder="Cari nama..." oninput="renderRekap()">
+      <span class="count-info" id="rekapCount"></span>
+    </div>
+    <div class="report-list" id="reportList"></div>
+  </div>
+
+  <div class="panel" id="panel-kpi">
+    <div class="filter-bar">
+      <select id="kpiFilterJabatan" onchange="renderKpiDashboard()">
+        <option value="">Pilih jabatan</option>
+        <option value="__semua__">Semua jabatan</option>
+        <option>Manager HRD-GA-FAT-IT-HSE</option>
+            <option>Sr. SPV HR-GA</option>
+        <option>Staff HR-GA</option>
+        <option>Staff IT-GA</option>
+        <option>Staff HSE-GA</option>
+        <option>Staff Accounting AP</option>
+        <option>Staff Accounting AR</option>
+      </select>
+      <input type="date" id="kpiFilterDari" onchange="renderKpiDashboard()">
+      <span style="font-size:12px;color:var(--steel);">sampai</span>
+      <input type="date" id="kpiFilterSampai" onchange="renderKpiDashboard()">
+    </div>
+    <div class="kpi-filter-note">Persentase dihitung dari pekerjaan harian yang ditandai selesai untuk tiap KPI — ini menunjukkan aktivitas dan bukti pendukung KPI, bukan pengganti target/realisasi kuantitatif resmi (misalnya nilai tepat waktu payroll dalam %).</div>
+    <div id="kpiDashboard"></div>
+  </div>
+
+  <div class="panel" id="panel-kelola">
+    <div class="filter-bar">
+      <select id="manageJabatan" onchange="renderKpiManage()">
+        <option value="">Pilih jabatan</option>
+        <option>Manager HRD-GA-FAT-IT-HSE</option>
+            <option>Sr. SPV HR-GA</option>
+        <option>Staff HR-GA</option>
+        <option>Staff IT-GA</option>
+        <option>Staff HSE-GA</option>
+        <option>Staff Accounting AP</option>
+        <option>Staff Accounting AR</option>
+      </select>
+    </div>
+    <div class="manage-note">Perubahan di sini langsung memengaruhi pilihan KPI yang muncul di formulir laporan dan Dashboard KPI untuk semua orang.</div>
+    <div id="kpiManageList"></div>
+  </div>
+</div>
+
+<script>
+const PROGRESS_LABELS = {
+  belum:'Belum mulai', proses:'Dalam proses', selesai:'Selesai', tertunda:'Tertunda'
+};
+const DEFAULT_KPI_MAP = {
+  'Manager HRD-GA-FAT-IT-HSE': [
+    'Pencapaian target KPI seluruh tim (HR-GA, IT-GA, HSE-GA, Accounting AP/AR)',
+    'Kepatuhan regulasi ketenagakerjaan, perpajakan, dan K3 secara menyeluruh',
+    'Efektivitas anggaran departemen (budget vs realisasi)',
+    'Penyelesaian isu eskalasi lintas fungsi tepat waktu',
+    'Pembinaan dan evaluasi kinerja tim',
+    'Ketepatan waktu pelaporan manajemen ke pimpinan/kantor pusat Jepang'
+  ],
+  'Sr. SPV HR-GA': [
+    'Ketepatan waktu proses payroll',
+    'Pengelolaan data kehadiran & cuti karyawan',
+    'Penyelesaian rekrutmen sesuai lead time',
+    'Kepatuhan dokumen ketenagakerjaan (kontrak, wajib lapor, BPJS)',
+    'Penanganan keluhan/isu karyawan',
+    'Kelancaran layanan GA (fasilitas, kebersihan, keamanan)'
+  ],
+  'Staff HR-GA': [
+    'Ketepatan input data absensi & lembur',
+    'Kelengkapan dokumen administrasi karyawan',
+    'Waktu respon permintaan ATK/fasilitas GA',
+    'Ketepatan waktu pelaporan BPJS',
+    'Update data karyawan (mutasi/promosi/resign)'
+  ],
+  'Staff IT-GA': [
+    'Waktu respon tiket/troubleshooting IT',
+    'Uptime sistem & jaringan kantor',
+    'Ketepatan waktu maintenance perangkat & backup data',
+    'Penyelesaian instalasi/setup perangkat baru',
+    'Dukungan teknis fasilitas GA (CCTV, akses pintu, dll)'
+  ],
+  'Staff HSE-GA': [
+    'Zero accident / pengendalian kecelakaan kerja',
+    'Kepatuhan APD & prosedur K3 (hasil patrol)',
+    'Ketepatan waktu pelaporan insiden/near-miss',
+    'Tindak lanjut temuan safety patrol',
+    'Kelengkapan dokumen HSE (izin lingkungan, MCU, dll)'
+  ],
+  'Staff Accounting AP': [
+    'Ketepatan waktu pembayaran ke vendor/supplier',
+    'Akurasi pencatatan invoice/tagihan',
+    'Ketepatan waktu rekonsiliasi hutang usaha',
+    'Kelengkapan dokumen pendukung pembayaran',
+    'Ketepatan waktu pelaporan pajak terkait AP (PPN masukan/WHT)'
+  ],
+  'Staff Accounting AR': [
+    'Ketepatan waktu penagihan invoice ke customer',
+    'Pengendalian aging piutang (AR tertagih tepat waktu)',
+    'Akurasi pencatatan penerimaan pembayaran',
+    'Ketepatan waktu rekonsiliasi piutang usaha',
+    'Ketepatan waktu pelaporan pajak terkait AR (PPN keluaran)'
+  ]
+};
+let reports = [];
+let kpiConfig = JSON.parse(JSON.stringify(DEFAULT_KPI_MAP));
+let taskRowCount = 0;
+
+async function loadKpiConfig(){
+  try{
+    const res = await window.storage.get('kpi-config', true);
+    if(res && res.value){
+      const loaded = JSON.parse(res.value);
+      ALL_JABATAN.forEach(j=>{
+        if(!Array.isArray(loaded[j])) loaded[j] = DEFAULT_KPI_MAP[j] ? [...DEFAULT_KPI_MAP[j]] : [];
+      });
+      kpiConfig = loaded;
+    }
+  }catch(e){ /* pakai default jika belum ada konfigurasi tersimpan */ }
+  onJabatanChange();
+  if(document.getElementById('manageJabatan').value) renderKpiManage();
+}
+
+async function saveKpiConfig(){
+  try{
+    await window.storage.set('kpi-config', JSON.stringify(kpiConfig), true);
+  }catch(e){ console.error('Gagal menyimpan konfigurasi KPI', e); }
+}
+
+function renderKpiManage(){
+  const jabatan = document.getElementById('manageJabatan').value;
+  const container = document.getElementById('kpiManageList');
+  if(!jabatan){
+    container.innerHTML = '<div class="empty-state">Pilih jabatan untuk mengatur daftar KPI-nya.</div>';
+    return;
+  }
+  const list = kpiConfig[jabatan] || [];
+  const items = list.map((k,idx)=>`
+    <div class="manage-item" id="manage-item-${idx}">
+      <span class="manage-item-text">${escapeHtml(k)}</span>
+      <button onclick="startEditKpi('${jabatan}', ${idx})">Edit</button>
+      <button class="del-btn" onclick="deleteKpiItem('${jabatan}', ${idx})">Hapus</button>
+    </div>
+  `).join('');
+  container.innerHTML = (list.length ? items : '<div class="empty-state">Belum ada KPI untuk jabatan ini.</div>') + `
+    <div class="add-kpi-row">
+      <input type="text" id="newKpiInput" placeholder="Tambahkan KPI baru...">
+      <button onclick="addKpiItem('${jabatan}')">+ Tambah KPI</button>
+    </div>
+  `;
+}
+
+function startEditKpi(jabatan, idx){
+  const el = document.getElementById('manage-item-'+idx);
+  const current = kpiConfig[jabatan][idx];
+  el.innerHTML = `
+    <input type="text" id="editKpiInput">
+    <button onclick="saveEditKpi('${jabatan}', ${idx})">Simpan</button>
+    <button onclick="renderKpiManage()">Batal</button>
+  `;
+  const inp = document.getElementById('editKpiInput');
+  inp.value = current;
+  inp.focus();
+}
+
+async function saveEditKpi(jabatan, idx){
+  const inp = document.getElementById('editKpiInput');
+  const val = inp.value.trim();
+  if(!val) return;
+  kpiConfig[jabatan][idx] = val;
+  await saveKpiConfig();
+  renderKpiManage();
+  onJabatanChange();
+}
+
+async function deleteKpiItem(jabatan, idx){
+  if(!confirm('Hapus KPI ini dari daftar? Laporan lama yang sudah memakai KPI ini tidak ikut terhapus, hanya tidak muncul lagi sebagai pilihan baru.')) return;
+  kpiConfig[jabatan].splice(idx,1);
+  await saveKpiConfig();
+  renderKpiManage();
+  onJabatanChange();
+}
+
+async function addKpiItem(jabatan){
+  const inp = document.getElementById('newKpiInput');
+  const val = inp.value.trim();
+  if(!val) return;
+  if(!kpiConfig[jabatan]) kpiConfig[jabatan] = [];
+  kpiConfig[jabatan].push(val);
+  await saveKpiConfig();
+  renderKpiManage();
+  onJabatanChange();
+}
+
+function getKpiOptionsHtml(jabatan){
+  const list = kpiConfig[jabatan] || [];
+  let opts = '<option value="">Pilih KPI terkait</option>';
+  list.forEach(k=>{ opts += `<option value="${escapeHtml(k)}">${escapeHtml(k)}</option>`; });
+  opts += '<option value="__non_kpi__">Lainnya / non-KPI</option>';
+  return opts;
+}
+
+function onJabatanChange(){
+  const jabatan = document.getElementById('f-jabatan').value;
+  document.querySelectorAll('.t-kpi').forEach(sel=>{
+    sel.innerHTML = getKpiOptionsHtml(jabatan);
+  });
+}
+
+async function loadReports(){
+  try{
+    const res = await window.storage.get('laporan-harian', true);
+    reports = res ? JSON.parse(res.value) : [];
+  }catch(e){ reports = []; }
+  renderRekap();
+}
+
+async function saveReports(){
+  try{
+    await window.storage.set('laporan-harian', JSON.stringify(reports), true);
+  }catch(e){ console.error('Gagal menyimpan', e); }
+}
+
+function switchTab(name){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active', t.dataset.tab===name));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById('panel-'+name).classList.add('active');
+  if(name==='rekap') renderRekap();
+  if(name==='kpi') renderKpiDashboard();
+  if(name==='kelola') renderKpiManage();
+}
+
+const ALL_JABATAN = Object.keys(DEFAULT_KPI_MAP);
+
+function computeAchievement(jabatan, dari, sampai){
+  let total = 0, selesai = 0;
+  reports.filter(r=>
+    r.jabatan===jabatan &&
+    (!dari || r.tanggal>=dari) &&
+    (!sampai || r.tanggal<=sampai)
+  ).forEach(r=>{
+    r.tasks.forEach(t=>{
+      if(!t.kpi || t.kpi==='__non_kpi__') return;
+      total++;
+      if(t.progress==='selesai') selesai++;
+    });
+  });
+  return {total, selesai, pct: total ? Math.round((selesai/total)*100) : 0};
+}
+
+function renderAchievementChart(dari, sampai){
+  const data = ALL_JABATAN.map(j=>({jabatan:j, ...computeAchievement(j, dari, sampai)}));
+  return `<div class="chart-title">Persentase pencapaian KPI per jabatan</div>
+    <div class="chart-wrap">${data.map(d=>`
+      <div class="chart-row">
+        <div class="chart-label">${escapeHtml(d.jabatan)}</div>
+        <div class="chart-bar-wrap"><div class="chart-bar" style="width:${d.pct}%;"></div></div>
+        <div class="chart-pct">${d.total ? d.pct+'%' : '—'}</div>
+      </div>
+    `).join('')}</div>`;
+}
+
+function renderJabatanKpiSection(jabatan, dari, sampai, collapsible){
+  const kpiList = kpiConfig[jabatan] || [];
+  const stats = {};
+  kpiList.forEach(k=>{ stats[k] = {total:0, selesai:0, proses:0, tertunda:0, belum:0}; });
+  let nonKpiCount = 0;
+
+  reports.filter(r=>
+    r.jabatan===jabatan &&
+    (!dari || r.tanggal>=dari) &&
+    (!sampai || r.tanggal<=sampai)
+  ).forEach(r=>{
+    r.tasks.forEach(t=>{
+      if(!t.kpi || t.kpi==='__non_kpi__'){ nonKpiCount++; return; }
+      if(!stats[t.kpi]) stats[t.kpi] = {total:0, selesai:0, proses:0, tertunda:0, belum:0};
+      stats[t.kpi].total++;
+      stats[t.kpi][t.progress] = (stats[t.kpi][t.progress]||0) + 1;
+    });
+  });
+
+  const rows = kpiList.map(k=>{
+    const s = stats[k];
+    const pct = s.total ? Math.round((s.selesai/s.total)*100) : 0;
+    return `<div class="kpi-row">
+      <div class="kpi-row-head">
+        <span class="kpi-name">${escapeHtml(k)}</span>
+        <span class="kpi-pct">${s.total ? pct+'% selesai' : 'Belum ada aktivitas'}</span>
+      </div>
+      <div class="kpi-bar-wrap"><div class="kpi-bar" style="width:${pct}%;"></div></div>
+      <div class="kpi-substats">${s.total} aktivitas tercatat · ${s.selesai} selesai · ${s.proses} proses · ${s.tertunda} tertunda</div>
+    </div>`;
+  }).join('');
+  const nonKpiHtml = nonKpiCount ? `<div class="kpi-nonkpi-note">${nonKpiCount} aktivitas tercatat di luar KPI (pekerjaan administratif/lainnya).</div>` : '';
+
+  if(collapsible){
+    const bodyId = 'kpisec-' + jabatan.replace(/[^a-zA-Z0-9]/g,'');
+    return `<div class="kpi-section">
+      <div class="kpi-section-head" onclick="toggleKpiSection('${bodyId}')">${escapeHtml(jabatan)}</div>
+      <div class="kpi-section-body" id="${bodyId}">${rows}${nonKpiHtml}</div>
+    </div>`;
+  }
+  return `<div class="kpi-section-body-plain">${rows}${nonKpiHtml}</div>`;
+}
+
+function toggleKpiSection(id){
+  document.getElementById(id).classList.toggle('show');
+}
+
+function renderKpiDashboard(){
+  const jabatan = document.getElementById('kpiFilterJabatan').value;
+  const dari = document.getElementById('kpiFilterDari').value;
+  const sampai = document.getElementById('kpiFilterSampai').value;
+  const container = document.getElementById('kpiDashboard');
+
+  let html = renderAchievementChart(dari, sampai);
+
+  if(!jabatan){
+    html += '<div class="empty-state">Pilih jabatan, atau "Semua jabatan", di atas untuk melihat rincian per KPI.</div>';
+    container.innerHTML = html;
+    return;
+  }
+
+  if(jabatan==='__semua__'){
+    ALL_JABATAN.forEach(j=>{
+      html += renderJabatanKpiSection(j, dari, sampai, true);
+    });
+  } else {
+    html += renderJabatanKpiSection(jabatan, dari, sampai, false);
+  }
+  container.innerHTML = html;
+}
+
+function addTaskRow(){
+  taskRowCount++;
+  const id = 'row'+taskRowCount;
+  const tr = document.createElement('tr');
+  tr.id = id;
+  tr.innerHTML = `
+    <td><input type="text" class="t-jenis" placeholder="Contoh: Rekap absensi karyawan shift 1"></td>
+    <td><input type="time" class="t-mulai" onchange="updateTotals()"></td>
+    <td><input type="time" class="t-selesai" onchange="updateTotals()"></td>
+    <td>
+      <select class="t-progress">
+        <option value="belum">Belum mulai</option>
+        <option value="proses">Dalam proses</option>
+        <option value="selesai">Selesai</option>
+        <option value="tertunda">Tertunda</option>
+      </select>
+    </td>
+    <td><select class="t-kpi">${getKpiOptionsHtml(document.getElementById('f-jabatan').value)}</select></td>
+    <td><input type="text" class="t-ket" placeholder="Catatan/kendala (opsional)"></td>
+    <td class="col-del"><button type="button" class="del-row-btn" onclick="removeTaskRow('${id}')" aria-label="Hapus baris">&times;</button></td>
+  `;
+  document.getElementById('taskBody').appendChild(tr);
+  updateTotals();
+}
+
+function removeTaskRow(id){
+  const el = document.getElementById(id);
+  if(el) el.remove();
+  updateTotals();
+}
+
+function timeToMinutes(t){
+  if(!t) return null;
+  const [h,m] = t.split(':').map(Number);
+  return h*60+m;
+}
+
+function updateTotals(){
+  const rows = document.querySelectorAll('#taskBody tr');
+  let totalMinutes = 0;
+  rows.forEach(row=>{
+    const mulai = timeToMinutes(row.querySelector('.t-mulai').value);
+    const selesai = timeToMinutes(row.querySelector('.t-selesai').value);
+    if(mulai!==null && selesai!==null && selesai>mulai){
+      totalMinutes += (selesai-mulai);
+    }
+  });
+  const jam = Math.floor(totalMinutes/60);
+  const menit = totalMinutes%60;
+  document.getElementById('totalsBar').innerHTML =
+    `<span>Jumlah pekerjaan: <b>${rows.length}</b></span><span>Total jam tercatat: <b>${jam}j ${menit}m</b></span>`;
+}
+
+async function submitReport(){
+  const nama = document.getElementById('f-nama').value.trim();
+  const jabatan = document.getElementById('f-jabatan').value;
+  const tanggal = document.getElementById('f-tanggal').value;
+  const rows = document.querySelectorAll('#taskBody tr');
+
+  if(!nama || !jabatan || !tanggal){
+    alert('Mohon lengkapi nama, jabatan, dan tanggal.');
+    return;
+  }
+  if(!rows.length){
+    alert('Tambahkan minimal satu jenis pekerjaan.');
+    return;
+  }
+
+  const tasks = [];
+  let invalid = false;
+  rows.forEach(row=>{
+    const jenis = row.querySelector('.t-jenis').value.trim();
+    const mulai = row.querySelector('.t-mulai').value;
+    const selesai = row.querySelector('.t-selesai').value;
+    const progress = row.querySelector('.t-progress').value;
+    const kpi = row.querySelector('.t-kpi').value;
+    const ket = row.querySelector('.t-ket').value.trim();
+    if(!jenis) invalid = true;
+    tasks.push({jenis, mulai, selesai, progress, kpi, ket});
+  });
+  if(invalid){
+    alert('Setiap baris pekerjaan harus diisi jenis pekerjaannya.');
+    return;
+  }
+
+  const report = {
+    id: 'r'+Date.now()+Math.floor(Math.random()*1000),
+    nama, jabatan, tanggal, tasks,
+    createdAt: Date.now()
+  };
+  reports.unshift(report);
+  await saveReports();
+
+  document.getElementById('f-nama').value='';
+  document.getElementById('f-jabatan').value='';
+  document.getElementById('f-tanggal').value='';
+  document.getElementById('taskBody').innerHTML='';
+  updateTotals();
+
+  const msg = document.getElementById('formMsg');
+  msg.style.display='block';
+  setTimeout(()=>{msg.style.display='none';}, 3500);
+}
+
+function formatTanggal(dateStr){
+  if(!dateStr) return '';
+  const d = new Date(dateStr+'T00:00:00');
+  return d.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+}
+
+function reportDurationMinutes(report){
+  let total = 0;
+  report.tasks.forEach(t=>{
+    const mulai = timeToMinutes(t.mulai);
+    const selesai = timeToMinutes(t.selesai);
+    if(mulai!==null && selesai!==null && selesai>mulai) total += (selesai-mulai);
+  });
+  return total;
+}
+
+function renderRekap(){
+  const dari = document.getElementById('filterTanggalDari').value;
+  const sampai = document.getElementById('filterTanggalSampai').value;
+  const jab = document.getElementById('filterJabatan').value;
+  const nm = document.getElementById('filterNama').value.trim().toLowerCase();
+
+  const filtered = reports.filter(r=>
+    (!dari || r.tanggal>=dari) &&
+    (!sampai || r.tanggal<=sampai) &&
+    (!jab || r.jabatan===jab) &&
+    (!nm || r.nama.toLowerCase().includes(nm))
+  );
+
+  document.getElementById('rekapCount').textContent = filtered.length + ' laporan ditemukan dari total ' + reports.length;
+
+  const list = document.getElementById('reportList');
+  if(!filtered.length){
+    list.innerHTML = '<div class="empty-state">Belum ada laporan yang cocok dengan filter ini.</div>';
+    return;
+  }
+
+  list.innerHTML = filtered.map(r=>{
+    const selesai = r.tasks.filter(t=>t.progress==='selesai').length;
+    const proses = r.tasks.filter(t=>t.progress==='proses').length;
+    const tertunda = r.tasks.filter(t=>t.progress==='tertunda').length;
+    const mins = reportDurationMinutes(r);
+    const jam = Math.floor(mins/60), menit = mins%60;
+
+    const rows = r.tasks.map(t=>{
+      const kpiLabel = t.kpi === '__non_kpi__' ? 'Lainnya / non-KPI' : (t.kpi || '-');
+      return `
+      <tr>
+        <td>${escapeHtml(t.jenis)}</td>
+        <td>${t.mulai||'-'} — ${t.selesai||'-'}</td>
+        <td><span class="badge badge-${t.progress}">${PROGRESS_LABELS[t.progress]}</span></td>
+        <td>${escapeHtml(kpiLabel)}</td>
+        <td>${escapeHtml(t.ket||'-')}</td>
+      </tr>
+    `;}).join('');
+
+    return `<div class="report-card">
+      <div class="report-summary" onclick="toggleDetail('${r.id}')">
+        <div>
+          <div class="report-who">${escapeHtml(r.nama)} — ${escapeHtml(r.jabatan)}</div>
+          <div class="report-meta">${formatTanggal(r.tanggal)}</div>
+        </div>
+        <div class="report-stats">
+          <span>${r.tasks.length} pekerjaan</span>
+          <span>${jam}j ${menit}m</span>
+          <span class="badge badge-selesai">${selesai} selesai</span>
+          <span class="badge badge-proses">${proses} proses</span>
+          ${tertunda ? `<span class="badge badge-tertunda">${tertunda} tertunda</span>` : ''}
+        </div>
+      </div>
+      <div class="report-detail" id="detail-${r.id}">
+        <table class="detail-table">
+          <thead><tr><th>Jenis pekerjaan</th><th>Waktu</th><th>Progress</th><th>KPI terkait</th><th>Keterangan</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function toggleDetail(id){
+  const el = document.getElementById('detail-'+id);
+  el.classList.toggle('show');
+}
+
+function escapeHtml(str){
+  const div = document.createElement('div');
+  div.textContent = str==null ? '' : str;
+  return div.innerHTML;
+}
+
+document.getElementById('f-tanggal').valueAsDate = new Date();
+addTaskRow();
+loadReports();
+loadKpiConfig();
+</script>
+</body>
+</html>
